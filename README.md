@@ -1,7 +1,6 @@
 # EX No.3.2. CREATE 3D MODEL FROM ORTHOGRAPHIC PROJECTION
-## DATE:
+## DATE:10-11-2026
 ## AIM:
-To create a 3D model from given orthographic projection.
 
 ## REQUIREMENTS:
 1. Autodesk fusion 360
@@ -10,38 +9,91 @@ To create a 3D model from given orthographic projection.
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
 ## PROCEDURE:
-1.	Open new file and then select sketch icon.
-2.	Select the plane for sketching. 
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
-3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch.
+Step 1: Open Autodesk Fusion 360
+● Open the Autodesk Fusion 360 application.
+● Click on New Design to create a new workspace.
+● Select the required units (millimetres).
+● Set the workspace to the Design environment.
+Step 2: Study the Orthographic Projection
+● Observe the given front view, top view and side view carefully.
+● Identify the overall length, width and height of the object.
+● Identify the circular holes, curved surface, base and central opening.
+● Understand the shape before starting the modelling process.
+Step 3: Select the Sketch Plane
+● Click on Create Sketch from the toolbar.
+● Select the XY plane as the sketch plane.
+● The sketch workspace will appear on the screen.
+● Use the required drawing tools to create the base profile.
+<img width="968" height="692" alt="Screenshot 2026-11-10 205416" src="https://github.com/user-attachments/assets/1ba0f4cc-43ad-4d27-9f4c-c3b79a0e5cdf" />
 
-![image](https://user-images.githubusercontent.com/113594316/198823371-bacc7928-28aa-45dd-a652-8833f95e3ea9.png)
+Step 4: Draw the Base Profile
+● Select the Line tool to draw the main base shape.
+● Use the Circle tool to draw the circular ends.
+● Draw the connecting rectangular portion between the two circular ends.
+● Make sure that the circles and connecting portion are properly aligned.
+Apply the required dimensions using the Dimension tool.
+<img width="837" height="392" alt="Screenshot 2026-11-10 210002" src="https://github.com/user-attachments/assets/517c581d-e992-4be9-84c6-f0789ee624e9" />
+<img width="482" height="528" alt="Screenshot 2026-11-30 144928" src="https://github.com/user-attachments/assets/dee43eb9-4500-407a-bcf5-0b297628e5ea" />
 
-4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
+Step 5: Create the Circular Holes
+● Select the Circle tool from the Sketch toolbar.
+● Draw circular profiles at both ends of the base.
+● Position the circles according to the given drawing.
+● Apply suitable dimensions to maintain accuracy.
+● Finish the sketch after completing the circular profiles.
+Step 6: Extrude the Base
+● Select Finish Sketch.
+● Click on the Extrude tool from the Solid toolbar.
+● Select the closed base profile.
+● Enter the required thickness value.
+● Click OK to convert the 2D sketch into a 3D solid model.
+<img width="858" height="633" alt="Screenshot 2026-11-12 084206" src="https://github.com/user-attachments/assets/40990594-e1ff-4783-b19a-468c35479fa4" />
 
-![image](https://user-images.githubusercontent.com/113594316/198823384-c72c4c0f-9650-48db-b7da-697a0f22886b.png)
+Step 7: Create the Curved Arch
+● Select the appropriate vertical plane.
+● Click on Create Sketch.
+● Use the Arc tool to draw the curved arch profile.
+● Draw the required supporting vertical lines.
+● Create the central opening according to the orthographic drawing.
+● Apply the required dimensions and complete the sketch.
+Step 8: Create the 3D Arch
+● Click on Finish Sketch.
+● Select the required arch profile.
+● Use the Extrude tool to create the curved supporting portion.
+● Enter the required thickness.
+● Select Join operation to combine it with the base, if the geometry allows.
+● Click OK to complete the feature.
+img width="965" height="662" alt="Screenshot 2026-11-10 210613" src="https://github.com/user-attachments/assets/c8e33d37-9928-4cab-bb84-7325a43d7bcf" />
+Step 9: Create the Top Hole
+● Select the top curved surface or suitable sketch plane.
+● Create a new sketch.
+● Use the Circle tool to draw the small circular hole.
+● Apply the required diameter and position.
+● Finish the sketch and use the Extrude Cut operation to create the hole.
+<img width="907" height="417" alt="Screenshot 2026-11-12 084054" src="https://github.com/user-attachments/assets/ca509f50-26f6-42ee-9bf0-80d52804f509" />
+<img width="482" height="528" alt="Screenshot 2026-11-30 144928" src="https://github.com/user-attachments/assets/5b82e54a-e9e1-45f0-8bc4-22177ab77fc8" />
 
-5.	Use inspect feature to measure the dimensions of sketch.
-
-![image](https://user-images.githubusercontent.com/113594316/198823390-0832a221-257e-439f-99b4-1a8beca74b56.png)
-
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
-
-![image](https://user-images.githubusercontent.com/113594316/198823401-1b79c82e-7665-4874-8135-52cbce3bb50d.png)
-
-7.	Use extrude option to convert 3D model from sketch
-
-![image](https://user-images.githubusercontent.com/113594316/198823408-d3d678f1-2247-41a2-abdd-b9a8918daef8.png)
-
-
-8.	After finishing the model convert to drawing sheet per  ISO standard.
-
-![image](https://user-images.githubusercontent.com/113594316/198823415-9d0a9454-b197-44bf-b90f-179c75602500.png)
-
-## INPUT:
-![image](https://user-images.githubusercontent.com/113594316/198823540-38a1b79a-1f68-4876-add9-adf59b98b386.png)
+Step 10: Complete the Side Holes
+● Select the circular profiles on both ends.
+● Use the Hole tool or Extrude Cut option.
+● Set the required hole diameter and depth.
+● Apply the same dimensions to both holes.
+● Check that the holes are properly positioned
+Step 11: Apply Finishing Operations 
+● Check all the edges and surfaces of the model. 
+● Use the Fillet tool wherever required. 
+● Remove unwanted portions using the Cut operation. 
+● Verify that the central opening and circular holes are correctly formed. 
+Step 12: Inspect the Final Model 
+● Change the view to Isometric View. 
+● Rotate the model to observe all sides. 
+● Check the base, curved arch, central opening and circular holes. 
+● Verify the overall shape with the given orthographic projection. 
+● Save the completed design using the Save option
+<img width="872" height="567" alt="Screenshot 2026-11-10 212841" src="https://github.com/user-attachments/assets/b373c255-49db-44ef-8043-dca61365fe43" />
 
 ## OUTPUT:
+<img width="1003" height="708" alt="Screenshot 2026-11-10 214652" src="https://github.com/user-attachments/assets/6fe9db2e-c664-4afa-aa38-a3bf0c195920" />
 
 ## RESULT:
 Thus, 3D model is created from orthographic projection.
